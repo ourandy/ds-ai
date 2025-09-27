@@ -1,0 +1,138 @@
+{
+  "Header": {
+    "Type": 3,
+    "ServerTimestamp": 1756126419,
+    "ClientTimestamp": 1756126403
+  },
+  "Body": [
+    {
+      "FixtureId": 16541597,
+      "Livescore": null,
+      "Markets": [
+        {
+          "Id": 2,
+          "Name": "Under/Over",
+          "Providers": [
+            {
+              "Id": 1,
+              "Name": "Unibet",
+              "LastUpdate": "2025-08-25T12:53:39.4895197Z",
+              "Bets": [
+                {
+                  "Id": 126323048016541597,
+                  "Name": "Over",
+                  "Line": "5.5",
+                  "BaseLine": "5.5",
+                  "Status": 3,
+                  "StartPrice": "5.0",
+                  "Price": "5.1",
+                  "Settlement": 1,
+                  "LastUpdate": "2025-08-25T12:53:27.9881928"
+                },
+                {
+                  "Id": 58474730216541597,
+                  "Name": "Under",
+                  "Line": "1.5",
+                  "BaseLine": "1.5",
+                  "Status": 3,
+                  "StartPrice": "5.8",
+                  "Price": "5.75",
+                  "Settlement": 2,
+                  "LastUpdate": "2025-08-25T12:53:27.9881928"
+                },
+                {
+                  "Id": 58474742616541597,
+                  "Name": "Under",
+                  "Line": "5.5",
+                  "BaseLine": "5.5",
+                  "Status": 3,
+                  "StartPrice": "1.13",
+                  "Price": "1.12",
+                  "Settlement": 2,
+                  "LastUpdate": "2025-08-25T12:53:27.9881928"
+                },
+                {
+                  "Id": 58474723616541597,
+                  "Name": "Under",
+                  "Line": "3.5",
+                  "BaseLine": "3.5",
+                  "Status": 3,
+                  "StartPrice": "1.78",
+                  "Price": "1.78",
+                  "Settlement": 2,
+                  "LastUpdate": "2025-08-25T12:53:27.9881928"
+                },
+                {
+                  "Id": 34235011616541597,
+                  "Name": "Over",
+                  "Line": "1.5",
+                  "BaseLine": "1.5",
+                  "Status": 3,
+                  "StartPrice": "1.09",
+                  "Price": "1.09",
+                  "Settlement": 1,
+                  "LastUpdate": "2025-08-25T12:53:27.9881928"
+                },
+                {
+                  "Id": 58474714116541597,
+                  "Name": "Under",
+                  "Line": "2.5",
+                  "BaseLine": "2.5",
+                  "Status": 3,
+                  "StartPrice": "2.88",
+                  "Price": "2.88",
+                  "Settlement": 2,
+                  "LastUpdate": "2025-08-25T12:53:27.9881928"
+                },
+                {
+                  "Id": 58474733116541597,
+                  "Name": "Under",
+                  "Line": "4.5",
+                  "BaseLine": "4.5",
+                  "Status": 3,
+                  "StartPrice": "1.33",
+                  "Price": "1.33",
+                  "Settlement": 2,
+                  "LastUpdate": "2025-08-25T12:53:27.9881928"
+                },
+                {
+                  "Id": 62467511816541597,
+                  "Name": "Over",
+                  "Line": "3.5",
+                  "BaseLine": "3.5",
+                  "Status": 3,
+                  "StartPrice": "1.89",
+                  "Price": "1.89",
+                  "Settlement": 1,
+                  "LastUpdate": "2025-08-25T12:53:27.9881928"
+                },
+                {
+                  "Id": 28265048516541597,
+                  "Name": "Over",
+                  "Line": "4.5",
+                  "BaseLine": "4.5",
+                  "Status": 3,
+                  "StartPrice": "2.95",
+                  "Price": "3.0",
+                  "Settlement": 1,
+                  "LastUpdate": "2025-08-25T12:53:27.9881928"
+                },
+                {
+                  "Id": 92120584716541597,
+                  "Name": "Over",
+                  "Line": "2.5",
+                  "BaseLine": "2.5",
+                  "Status": 3,
+                  "StartPrice": "1.35",
+                  "Price": "1.35",
+                  "Settlement": 1,
+                  "LastUpdate": "2025-08-25T12:53:27.9881928"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
